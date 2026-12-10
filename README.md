@@ -8,5 +8,5 @@ spending trends, and unit economics.
 - Dhruvi Kantariya 
 - Prachi Tarmale
 - Subhodev Sahu
-- Member 4
+- Rudra Singh
 - Member 5
