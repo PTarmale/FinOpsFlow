@@ -9,4 +9,4 @@ spending trends, and unit economics.
 - Prachi Tarmale
 - Subhodev Sahu
 - Rudra Singh
-- Member 5
+- Ashutosh Jangid
