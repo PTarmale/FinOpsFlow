@@ -4,7 +4,7 @@
 -Module: Financial Analytics & Business Intelligence
 -Visualization Platform: Microsoft Power BI
 
-## 📊 Project Overview
+## 📊 Project Overview 
 
 FinOpsFlow is an ambitious cloud financial intelligence project designed to address the growing complexity of cloud cost management across modern cloud environments.
 
