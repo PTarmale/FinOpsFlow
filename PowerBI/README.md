@@ -1,8 +1,8 @@
 # FinOpsFlow | Cloud Cost Intelligence & Unit Economics Engine 
 
--Domain: FinOps (Financial Operations) & Cloud Cost Analytics
--Module: Financial Analytics & Business Intelligence
--Visualization Platform: Microsoft Power BI
+- Domain: FinOps (Financial Operations) & Cloud Cost Analytics
+- Module: Financial Analytics & Business Intelligence
+- Visualization Platform: Microsoft Power BI
 
 ## 📊 Project Overview
 
