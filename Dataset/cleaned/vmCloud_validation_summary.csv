@@ -1,0 +1,12 @@
+Validation Check,Result
+Total Records,2000000
+Total Columns,19
+Missing Values,200666
+Duplicate Rows,0
+Missing Timestamps,200666
+Missing VM IDs,200638
+Negative CPU Usage,0
+Negative Memory Usage,0
+Negative Network Traffic,0
+Negative Power Consumption,0
+Negative Execution Time,0
