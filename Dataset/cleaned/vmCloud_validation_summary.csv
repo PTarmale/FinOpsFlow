@@ -1,0 +1,18 @@
+Metric,Result
+Total Rows,2000000
+Total Columns,19
+Missing Values,200666
+Duplicate Rows,0
+Missing Timestamps,200666
+Unknown VM IDs,200638
+Negative Numeric Values,0
+Successfully Parsed Timestamps,1799334
+Invalid Non-Missing Timestamps,0
+Invalid Missing Indicators,0
+CPU Usage IQR Outliers,0
+Memory Usage IQR Outliers,0
+Network Traffic IQR Outliers,0
+Power Consumption IQR Outliers,0
+Executed Instructions IQR Outliers,0
+Execution Time IQR Outliers,0
+Energy Efficiency IQR Outliers,0
