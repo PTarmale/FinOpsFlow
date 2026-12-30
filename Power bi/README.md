@@ -74,7 +74,6 @@ SUM(vmCloud_data_cleaned[network_traffic])
 
 ## 📊 Cloud Resource Analytics dashboard 
 
-<img width="2200" height="1234" alt="image" src="https://github.com/user-attachments/assets/a12ebdf0-e280-4eca-ae95-bb11f819c1cd" />
 
 ## Module 02 — Serverless Cost & Performance Analytics 
 
@@ -127,7 +126,7 @@ AVERAGE(serverless_architecture_metrics_cleaned[execution_duration_ms])
 
 ## 📈 Serverless Cost & Performance Analytics dashboard 
 
-<img width="2064" height="1166" alt="image" src="https://github.com/user-attachments/assets/ce3f022d-5879-4892-9a2f-e7830d15af15" />
+
 
 ## Module 03 — FinOps Executive Intelligence
 
